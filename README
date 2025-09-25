@@ -1,0 +1,23 @@
+# EDA Transactions Analysis  
+
+## 📌 Overview  
+This project focuses on analyzing a dataset using *Python (Jupyter Notebook)* for data cleaning & exploratory data analysis (EDA),  
+and building an interactive *Power BI dashboard* for visualization and insights.  
+
+## 🔧 Tools Used  
+- Python (Pandas, Matplotlib, Seaborn)  
+- Jupyter Notebook  
+- Power BI  
+- SQL Server  
+
+## 📊 Project Steps  
+1. Data cleaning & preprocessing in Jupyter Notebook.  
+2. Exploratory Data Analysis (EDA) with visualizations.  
+3. Exporting cleaned dataset to Excel/CSV.  
+4. Building a Power BI dashboard with KPIs, charts, and slicers.  
+
+## 📥 Download Files  
+- [https://docs.google.com/spreadsheets/d/1BResFw2qmQCh_cSEHb0fEoF9Q-6MzSAq/edit?usp=drive_link&ouid=116441926018566499268&rtpof=true&sd=true)
+ 
+## 🙌 Author  
+Created by [MOHAMED OSAMA] 
